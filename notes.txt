@@ -1,0 +1,2 @@
+This is pseudocode for my education path
+- This is the first change im this file
